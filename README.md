@@ -1,10 +1,3 @@
-<h1 align="center">Hi 👋, I'm Trevor (AKA: trevqxs)</h1>
-<h3 align="center">An average coder</h3>
-
----
-
-</br>
-
 ### Languages and Tools:
 <p align="left">
 <img src="https://img.shields.io/badge/Node.JS-black?style=for-the-badge&logo=node.js" />
